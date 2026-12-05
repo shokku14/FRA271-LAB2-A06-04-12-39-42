@@ -1,0 +1,3 @@
+profile,mu,bits,file,source,trial,ramp_s,target,stage,time,cmd,step_Hz,actual,peak,last_stable,stable_at,hold_time
+Slow,4,010,test_lim_14_trail5.mat,extra,5,60,3000,Ramp,40.818,1800.15,24002,1424.560548,1799.414065,1785.893559,40.807,0
+Slow,4,010,test_lim_14_trail6.mat,extra,6,60,3000,Ramp,48.76,2194.125,29255,1746.679685,2193.823242,2174.718749,48.749,0

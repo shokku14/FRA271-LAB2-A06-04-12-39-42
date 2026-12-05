@@ -1,0 +1,7 @@
+{
+  "source": "https://github.com/MINIFI2548/FRA271_LAB2_ACTUATOR_FRAB12/blob/6abad0a82bcc8b727660b9a5eeee2ae8c8704ccc/BLDC/BLDC_Explorer.stwb6",
+  "sha256": "cd5741fc6cfcc2a12ca9c18d6fbb848fdd84c062bd228bd0885ca33881bceaa3",
+  "algorithm": "sixStep",
+  "polePairs": 7,
+  "BEMFSensingADC": true
+}

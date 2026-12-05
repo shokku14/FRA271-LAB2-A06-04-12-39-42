@@ -1,0 +1,39 @@
+{
+  "tables_reproduced_byte_for_byte": 34,
+  "figures_reproduced_byte_for_byte": 23,
+  "report_total_pages": 34,
+  "main_pages_including_references": 28,
+  "cover_page": 1,
+  "appendix_pages": [
+    30,
+    31,
+    32,
+    33,
+    34
+  ],
+  "audit_pages": 16,
+  "native_math_objects_including_variable_definitions": 98,
+  "word_tables": 17,
+  "embedded_pdf_fonts": true,
+  "thai_regular_and_bold": "TH Sarabun New",
+  "cover_names_and_student_ids_equal_to_supplied_template": true,
+  "criteria": 54,
+  "available_points": 45.0,
+  "criterion_evidence_labels": {
+    "มีหลักฐานตามเกณฑ์": 46,
+    "แบบจำลองมีเงื่อนไข": 3,
+    "หลักฐานบางส่วน": 5
+  },
+  "manual_analysis_items": 28,
+  "continuous_right_aligned_page_numbers": true,
+  "exported_file_sha256": {
+    "FRA271_Criteria_Audit_Revision2.pdf": "bb5eaa38988f9dc73e102b0ea74fce3efbc54370b75b00da000d5e7f07cd3fee",
+    "FRA271_Lab2_Revision2.docx": "f3dfb9ae817fd88e0e6cfc07f646dda40507f3594ab7bfb5ff7b3bbdeb254288",
+    "FRA271_Lab2_Revision2.pdf": "799d57b3c463ce51e5782670132b9bba5d92d015b3677b15c9d10966804bd0da"
+  },
+  "delivered_pdf_sha256": {
+    "FRA271_Criteria_Audit_Revision2.pdf": "f0d5956997eaea7fc97f09c04b2903ecc58e7beee85e7bae0b2cc3c97064c187",
+    "FRA271_Lab2_Revision2.pdf": "74093177912ef716aa8a11566fb0704d6640beca88fffa1f84ca9aabde2afd44"
+  },
+  "delivered_pdf_pages_text_bookmarks_and_render_equal_to_exported_files": true
+}

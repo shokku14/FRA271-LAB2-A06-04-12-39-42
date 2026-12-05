@@ -1,0 +1,84 @@
+% D2
+\[
+i=\frac{(C-C_0)V_{\mathrm{ref}}}{(2^b-1)S}
+\]
+
+% D2
+\[
+\tau_L=\frac{m_g-m_0}{1000}\,g\,\ell
+\]
+
+% D4
+\[
+D=\frac{t_{\mathrm{on}}}{T_{\mathrm{PWM}}},\qquad f_{\mathrm{PWM}}=\frac{1}{T_{\mathrm{PWM}}}
+\]
+
+% D5
+\[
+n=\frac{60}{2\pi}\,\omega
+\]
+
+% D6
+\[
+\tau_m=K_m i,\qquad v_{\mathrm{emf}}=K_b\omega
+\]
+
+% D6
+\[
+L\frac{di}{dt}+Ri+K_b\omega=v_{\mathrm{in}}
+\]
+
+% D6
+\[
+J\frac{d\omega}{dt}+B\omega-K_mi=-\tau_L
+\]
+
+% D7
+\[
+\omega=\omega_{\mathrm{NL}}\left(1-\frac{\tau_L}{\tau_{\mathrm{ST}}}\right),\qquad i=i_{\mathrm{NL}}+(i_{\mathrm{ST}}-i_{\mathrm{NL}})\frac{\tau_L}{\tau_{\mathrm{ST}}}
+\]
+
+% D7
+\[
+P_{\mathrm{out}}=\tau_L\omega,\qquad P_{\max}=\frac{\tau_{\mathrm{ST}}\omega_{\mathrm{NL}}}{4}
+\]
+
+% D8
+\[
+\eta=100\,\frac{P_{\mathrm{out}}}{P_{\mathrm{in}}},\qquad P_{\mathrm{in}}=\overline{v(t)i(t)}\ \approx D V_s\overline{i}
+\]
+
+% D9
+\[
+\overline{v}_{\mathrm{SM}}=D_{\mathrm{SM}}V_s,\quad \overline{v}_{\mathrm{LAP}}=(2D_{\mathrm{LAP}}-1)V_s,\quad D_{\mathrm{LAP}}=\frac{1+D_{\mathrm{SM}}}{2}
+\]
+
+% D12
+\[
+H(z)=\frac{0.00094469+0.00188938z^{-1}+0.00094469z^{-2}}{1-1.91119707z^{-1}+0.91497583z^{-2}}
+\]
+
+% S2
+\[
+f_{\mathrm{STEP}}=\frac{n_{\mathrm{cmd}}N\mu}{60},\qquad e_n=\overline{n}_{\mathrm{meas}}-n_{\mathrm{cmd}}
+\]
+
+% B3
+\[
+\phi_{\mathrm{dir}}=360^\circ\frac{|\Delta t|}{T_e},\qquad \phi_{\mathrm{sep}}=\min(\phi_{\mathrm{dir}},360^\circ-\phi_{\mathrm{dir}})
+\]
+
+% B5
+\[
+f_e=\frac{1}{T_e},\qquad n=\frac{60 f_e}{p},\qquad \epsilon_n=100\,\frac{n-n_{\mathrm{target}}}{n_{\mathrm{target}}}
+\]
+
+% A4
+\[
+\tau_L=K_{t,\mathrm{eff}}\,i+b_0
+\]
+
+% A4
+\[
+q_{\eta}=\frac{\sqrt{i_{\mathrm{NL}}}}{\sqrt{i_{\mathrm{NL}}}+\sqrt{i_{\mathrm{ST}}}},\qquad \tau_{\eta}=q_{\eta}\tau_{\mathrm{ST}}
+\]
